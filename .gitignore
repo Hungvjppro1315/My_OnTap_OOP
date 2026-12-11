@@ -1,0 +1,12 @@
+
+# Không đưa file cấu hình nhạy cảm lên GitHub
+.env
+config/database.php
+
+# Không đưa file tạm
+.DS_Store
+*.log
+
+# Không đưa thư viện cài đặt
+vendor/
+node_modules/
